@@ -1,6 +1,6 @@
 'use strict';
 // Only the application shell is cached. User data and Firebase requests are untouched.
-const VERSION = '0.4.41';
+const VERSION = '0.4.42';
 const PREFIX = 'tripcontrol-3-shell-' + self.registration.scope + '-';
 const CACHE = PREFIX + VERSION;
 const ROOT = new URL('./', self.registration.scope);
