@@ -1,11 +1,11 @@
 'use strict';
 // Only the application shell is cached. User data and Firebase requests are untouched.
-const VERSION = '0.4.44';
+const VERSION = '0.4.45';
 const PREFIX = 'tripcontrol-3-shell-' + self.registration.scope + '-';
 const CACHE = PREFIX + VERSION;
 const ROOT = new URL('./', self.registration.scope);
 const INDEX = new URL('index.html', ROOT).href;
-const ASSETS = ['manifest.webmanifest','icon-192.png','icon-512.png'].map(p => new URL(p,ROOT).href);
+const ASSETS = ['manifest.webmanifest','icon-192.png?v=045','icon-512.png?v=045','icon-maskable-512.png'].map(p => new URL(p,ROOT).href);
 self.addEventListener('install', event => {
   event.waitUntil((async () => {
     const response = await fetch(INDEX, {cache:'reload'});
